@@ -1,127 +1,127 @@
-2026-12-05 17:37:38,987 - INFO - ============================================================
-2026-12-05 17:37:38,988 - INFO - IPTV GENERATOR - OPTIMIZED QUALITY MODE
-2026-12-05 17:37:38,988 - INFO - Strategy: Prioritize 1080p+, Remove low-quality tags, Fast ping
-2026-12-05 17:37:38,988 - INFO - ============================================================
-2026-12-05 17:37:38,988 - INFO - 
+2026-12-06 01:58:52,236 - INFO - ============================================================
+2026-12-06 01:58:52,236 - INFO - IPTV GENERATOR - OPTIMIZED QUALITY MODE
+2026-12-06 01:58:52,236 - INFO - Strategy: Prioritize 1080p+, Remove low-quality tags, Fast ping
+2026-12-06 01:58:52,236 - INFO - ============================================================
+2026-12-06 01:58:52,236 - INFO - 
 [1/3] FETCHING SOURCES
-2026-12-05 17:37:38,988 - INFO - ------------------------------------------------------------
-2026-12-05 17:37:38,988 - INFO - Fetching: https://raw.githubusercontent.com/dishiptv/dish/main/stream.m3u
-2026-12-05 17:37:38,995 - INFO - Fetching: https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
-2026-12-05 17:37:38,995 - INFO - Fetching: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8
-2026-12-05 17:37:38,996 - INFO - Fetching: https://iptv-org.github.io/iptv/index.m3u
-2026-12-05 17:37:38,996 - INFO - Fetching: https://raw.githubusercontent.com/binhex/iptv/main/eng.m3u
-2026-12-05 17:37:38,996 - INFO - Fetching: https://raw.githubusercontent.com/serdartas/iptv-playlist/main/refined.m3u
-2026-12-05 17:37:38,996 - INFO - Fetching: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
-2026-12-05 17:37:38,996 - INFO - Fetching: https://raw.githubusercontent.com/sultanarabi161/filoox-bdix/main/playlist.m3u
-2026-12-05 17:37:38,997 - INFO - Fetching: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u
-2026-12-05 17:37:38,997 - INFO - Fetching: https://raw.githubusercontent.com/AAAAAEXQOSyIpN2JZ0ehUQ/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u
-2026-12-05 17:37:38,997 - INFO - Fetching: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_usa.m3u8
-2026-12-05 17:37:38,997 - INFO - Fetching: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_uk.m3u8
-2026-12-05 17:37:38,997 - INFO - Fetching: https://raw.githubusercontent.com/HabibSay/free_iptv_m3u8/refs/heads/main/all_channels.m3u
-2026-12-05 17:37:38,998 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/top-movies.m3u
-2026-12-05 17:37:38,998 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/action-movies.m3u
-2026-12-05 17:37:38,998 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/comedy-movies.m3u
-2026-12-05 17:37:38,998 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/horror-movies.m3u
-2026-12-05 17:37:39,032 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/top-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
-2026-12-05 17:37:39,032 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/action-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
-2026-12-05 17:37:39,032 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/comedy-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
-2026-12-05 17:37:39,032 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/horror-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
-2026-12-05 17:37:39,104 - WARNING - HTTP 404: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
-2026-12-05 17:37:39,108 - INFO - ✓ 20 channels from https://raw.githubusercontent.com/serdartas/iptv-playlist/main/refined.m3u
-2026-12-05 17:37:39,110 - WARNING - HTTP 404: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u
-2026-12-05 17:37:39,120 - INFO - ✓ 1 channels from https://raw.githubusercontent.com/sultanarabi161/filoox-bdix/main/playlist.m3u
-2026-12-05 17:37:39,135 - INFO - ✓ 261 channels from https://raw.githubusercontent.com/AAAAAEXQOSyIpN2JZ0ehUQ/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u
-2026-12-05 17:37:39,190 - INFO - ✓ 2181 channels from https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
-2026-12-05 17:37:39,192 - WARNING - HTTP 404: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8
-2026-12-05 17:37:39,193 - INFO - ✓ 57 channels from https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_uk.m3u8
-2026-12-05 17:37:39,231 - INFO - ✓ 217 channels from https://raw.githubusercontent.com/dishiptv/dish/main/stream.m3u
-2026-12-05 17:37:39,512 - INFO - ✓ 11474 channels from https://iptv-org.github.io/iptv/index.m3u
-2026-12-05 17:37:39,516 - INFO - ✓ 20 channels from https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_usa.m3u8
-2026-12-05 17:37:39,585 - INFO - ✓ 2931 channels from https://raw.githubusercontent.com/binhex/iptv/main/eng.m3u
-2026-12-05 17:37:41,278 - INFO - ✓ 67050 channels from https://raw.githubusercontent.com/HabibSay/free_iptv_m3u8/refs/heads/main/all_channels.m3u
-2026-12-05 17:37:41,280 - INFO - Fetching: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
-2026-12-05 17:37:41,281 - INFO - Fetching: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u
-2026-12-05 17:37:41,281 - INFO - Fetching: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8
-2026-12-05 17:37:41,299 - WARNING - HTTP 404: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
-2026-12-05 17:37:41,301 - WARNING - HTTP 404: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u
-2026-12-05 17:37:41,313 - WARNING - HTTP 404: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8
-2026-12-05 17:37:41,320 - INFO - Channels after pre-filter (removed low-quality & blocked): 55089
-2026-12-05 17:37:41,320 - INFO - 
+2026-12-06 01:58:52,236 - INFO - ------------------------------------------------------------
+2026-12-06 01:58:52,237 - INFO - Fetching: https://raw.githubusercontent.com/dishiptv/dish/main/stream.m3u
+2026-12-06 01:58:52,243 - INFO - Fetching: https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+2026-12-06 01:58:52,244 - INFO - Fetching: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8
+2026-12-06 01:58:52,244 - INFO - Fetching: https://iptv-org.github.io/iptv/index.m3u
+2026-12-06 01:58:52,244 - INFO - Fetching: https://raw.githubusercontent.com/binhex/iptv/main/eng.m3u
+2026-12-06 01:58:52,244 - INFO - Fetching: https://raw.githubusercontent.com/serdartas/iptv-playlist/main/refined.m3u
+2026-12-06 01:58:52,244 - INFO - Fetching: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
+2026-12-06 01:58:52,244 - INFO - Fetching: https://raw.githubusercontent.com/sultanarabi161/filoox-bdix/main/playlist.m3u
+2026-12-06 01:58:52,245 - INFO - Fetching: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u
+2026-12-06 01:58:52,245 - INFO - Fetching: https://raw.githubusercontent.com/AAAAAEXQOSyIpN2JZ0ehUQ/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u
+2026-12-06 01:58:52,245 - INFO - Fetching: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_usa.m3u8
+2026-12-06 01:58:52,245 - INFO - Fetching: https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_uk.m3u8
+2026-12-06 01:58:52,245 - INFO - Fetching: https://raw.githubusercontent.com/HabibSay/free_iptv_m3u8/refs/heads/main/all_channels.m3u
+2026-12-06 01:58:52,245 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/top-movies.m3u
+2026-12-06 01:58:52,246 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/action-movies.m3u
+2026-12-06 01:58:52,246 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/comedy-movies.m3u
+2026-12-06 01:58:52,246 - INFO - Fetching: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/horror-movies.m3u
+2026-12-06 01:58:52,276 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/top-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
+2026-12-06 01:58:52,334 - INFO - ✓ 2181 channels from https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8
+2026-12-06 01:58:52,334 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/action-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
+2026-12-06 01:58:52,334 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/comedy-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
+2026-12-06 01:58:52,335 - ERROR - Error: https://aymrgknetzpucldhpkwm.supabase.co/storage/v1/object/public/tmdb/horror-movies.m3u - Cannot connect to host aymrgknetzpucldhpkwm.supaba
+2026-12-06 01:58:52,336 - WARNING - HTTP 404: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
+2026-12-06 01:58:52,337 - WARNING - HTTP 404: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u
+2026-12-06 01:58:52,344 - INFO - ✓ 262 channels from https://raw.githubusercontent.com/AAAAAEXQOSyIpN2JZ0ehUQ/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u
+2026-12-06 01:58:52,344 - WARNING - HTTP 404: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8
+2026-12-06 01:58:52,634 - INFO - ✓ 11536 channels from https://iptv-org.github.io/iptv/index.m3u
+2026-12-06 01:58:52,641 - INFO - ✓ 20 channels from https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_usa.m3u8
+2026-12-06 01:58:52,642 - INFO - ✓ 20 channels from https://raw.githubusercontent.com/serdartas/iptv-playlist/main/refined.m3u
+2026-12-06 01:58:52,643 - INFO - ✓ 57 channels from https://raw.githubusercontent.com/dp247/IPTV/master/playlists/playlist_uk.m3u8
+2026-12-06 01:58:52,648 - INFO - ✓ 217 channels from https://raw.githubusercontent.com/dishiptv/dish/main/stream.m3u
+2026-12-06 01:58:52,723 - INFO - ✓ 2931 channels from https://raw.githubusercontent.com/binhex/iptv/main/eng.m3u
+2026-12-06 01:58:54,360 - INFO - ✓ 67050 channels from https://raw.githubusercontent.com/HabibSay/free_iptv_m3u8/refs/heads/main/all_channels.m3u
+2026-12-06 01:58:54,363 - INFO - ✓ 1 channels from https://raw.githubusercontent.com/sultanarabi161/filoox-bdix/main/playlist.m3u
+2026-12-06 01:58:54,363 - INFO - Fetching: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
+2026-12-06 01:58:54,363 - INFO - Fetching: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u
+2026-12-06 01:58:54,363 - INFO - Fetching: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8
+2026-12-06 01:58:54,367 - WARNING - HTTP 404: https://raw.githubusercontent.com/ipstreet312/freeiptv/master/all.m3u
+2026-12-06 01:58:54,367 - WARNING - HTTP 404: https://raw.githubusercontent.com/LS-Station/streamecho/main/StreamEcho.m3u8
+2026-12-06 01:58:54,368 - WARNING - HTTP 404: https://raw.githubusercontent.com/Miraz6755/Iptv.m3u/main/DaddyLive.m3u
+2026-12-06 01:58:54,374 - INFO - Channels after pre-filter (removed low-quality & blocked): 55122
+2026-12-06 01:58:54,374 - INFO - 
 [2/3] CHECKING CHANNELS (Quality-Optimized)
-2026-12-05 17:37:41,320 - INFO - ------------------------------------------------------------
-2026-12-05 17:38:11,915 - INFO - Progress: 1000/55089
-2026-12-05 17:38:41,917 - INFO - Progress: 2000/55089
-2026-12-05 17:39:11,916 - INFO - Progress: 3000/55089
-2026-12-05 17:39:41,915 - INFO - Progress: 4000/55089
-2026-12-05 17:40:11,916 - INFO - Progress: 5000/55089
-2026-12-05 17:40:41,915 - INFO - Progress: 6000/55089
-2026-12-05 17:41:11,916 - INFO - Progress: 7000/55089
-2026-12-05 17:41:28,986 - INFO - Progress: 8000/55089
-2026-12-05 17:41:38,086 - INFO - Progress: 9000/55089
-2026-12-05 17:41:46,492 - INFO - Progress: 10000/55089
-2026-12-05 17:41:54,908 - INFO - Progress: 11000/55089
-2026-12-05 17:42:03,335 - INFO - Progress: 12000/55089
-2026-12-05 17:42:11,740 - INFO - Progress: 13000/55089
-2026-12-05 17:42:20,150 - INFO - Progress: 14000/55089
-2026-12-05 17:42:28,568 - INFO - Progress: 15000/55089
-2026-12-05 17:42:36,990 - INFO - Progress: 16000/55089
-2026-12-05 17:42:45,408 - INFO - Progress: 17000/55089
-2026-12-05 17:42:53,864 - INFO - Progress: 18000/55089
-2026-12-05 17:43:02,286 - INFO - Progress: 19000/55089
-2026-12-05 17:43:10,709 - INFO - Progress: 20000/55089
-2026-12-05 17:43:19,132 - INFO - Progress: 21000/55089
-2026-12-05 17:43:27,535 - INFO - Progress: 22000/55089
-2026-12-05 17:43:35,953 - INFO - Progress: 23000/55089
-2026-12-05 17:43:44,356 - INFO - Progress: 24000/55089
-2026-12-05 17:43:52,787 - INFO - Progress: 25000/55089
-2026-12-05 17:44:01,193 - INFO - Progress: 26000/55089
-2026-12-05 17:44:09,602 - INFO - Progress: 27000/55089
-2026-12-05 17:44:18,199 - INFO - Progress: 28000/55089
-2026-12-05 17:44:26,617 - INFO - Progress: 29000/55089
-2026-12-05 17:44:35,040 - INFO - Progress: 30000/55089
-2026-12-05 17:44:43,540 - INFO - Progress: 31000/55089
-2026-12-05 17:44:51,991 - INFO - Progress: 32000/55089
-2026-12-05 17:45:00,396 - INFO - Progress: 33000/55089
-2026-12-05 17:45:08,815 - INFO - Progress: 34000/55089
-2026-12-05 17:45:17,253 - INFO - Progress: 35000/55089
-2026-12-05 17:45:25,686 - INFO - Progress: 36000/55089
-2026-12-05 17:45:34,117 - INFO - Progress: 37000/55089
-2026-12-05 17:45:42,549 - INFO - Progress: 38000/55089
-2026-12-05 17:45:51,008 - INFO - Progress: 39000/55089
-2026-12-05 17:45:59,461 - INFO - Progress: 40000/55089
-2026-12-05 17:46:07,905 - INFO - Progress: 41000/55089
-2026-12-05 17:46:16,340 - INFO - Progress: 42000/55089
-2026-12-05 17:46:24,775 - INFO - Progress: 43000/55089
-2026-12-05 17:46:33,199 - INFO - Progress: 44000/55089
-2026-12-05 17:46:41,652 - INFO - Progress: 45000/55089
-2026-12-05 17:46:50,105 - INFO - Progress: 46000/55089
-2026-12-05 17:46:58,532 - INFO - Progress: 47000/55089
-2026-12-05 17:47:06,981 - INFO - Progress: 48000/55089
-2026-12-05 17:47:15,706 - INFO - Progress: 49000/55089
-2026-12-05 17:47:24,155 - INFO - Progress: 50000/55089
-2026-12-05 17:47:32,692 - INFO - Progress: 51000/55089
-2026-12-05 17:47:41,111 - INFO - Progress: 52000/55089
-2026-12-05 17:47:49,542 - INFO - Progress: 53000/55089
-2026-12-05 17:47:57,976 - INFO - Progress: 54000/55089
-2026-12-05 17:48:06,396 - INFO - Progress: 55000/55089
-2026-12-05 17:48:07,210 - INFO - Progress: 55089/55089
-2026-12-05 17:48:07,211 - INFO - 
+2026-12-06 01:58:54,374 - INFO - ------------------------------------------------------------
+2026-12-06 01:59:24,084 - INFO - Progress: 1000/55122
+2026-12-06 01:59:54,064 - INFO - Progress: 2000/55122
+2026-12-06 02:00:24,065 - INFO - Progress: 3000/55122
+2026-12-06 02:00:54,064 - INFO - Progress: 4000/55122
+2026-12-06 02:01:24,064 - INFO - Progress: 5000/55122
+2026-12-06 02:01:54,065 - INFO - Progress: 6000/55122
+2026-12-06 02:02:24,064 - INFO - Progress: 7000/55122
+2026-12-06 02:02:39,900 - INFO - Progress: 8000/55122
+2026-12-06 02:02:46,232 - INFO - Progress: 9000/55122
+2026-12-06 02:02:52,564 - INFO - Progress: 10000/55122
+2026-12-06 02:02:58,900 - INFO - Progress: 11000/55122
+2026-12-06 02:03:05,236 - INFO - Progress: 12000/55122
+2026-12-06 02:03:11,587 - INFO - Progress: 13000/55122
+2026-12-06 02:03:18,221 - INFO - Progress: 14000/55122
+2026-12-06 02:03:24,559 - INFO - Progress: 15000/55122
+2026-12-06 02:03:30,918 - INFO - Progress: 16000/55122
+2026-12-06 02:03:37,257 - INFO - Progress: 17000/55122
+2026-12-06 02:03:43,609 - INFO - Progress: 18000/55122
+2026-12-06 02:03:49,933 - INFO - Progress: 19000/55122
+2026-12-06 02:03:56,289 - INFO - Progress: 20000/55122
+2026-12-06 02:04:02,670 - INFO - Progress: 21000/55122
+2026-12-06 02:04:09,032 - INFO - Progress: 22000/55122
+2026-12-06 02:04:15,384 - INFO - Progress: 23000/55122
+2026-12-06 02:04:21,750 - INFO - Progress: 24000/55122
+2026-12-06 02:04:28,108 - INFO - Progress: 25000/55122
+2026-12-06 02:04:34,472 - INFO - Progress: 26000/55122
+2026-12-06 02:04:40,829 - INFO - Progress: 27000/55122
+2026-12-06 02:04:47,230 - INFO - Progress: 28000/55122
+2026-12-06 02:04:53,574 - INFO - Progress: 29000/55122
+2026-12-06 02:04:59,925 - INFO - Progress: 30000/55122
+2026-12-06 02:05:06,284 - INFO - Progress: 31000/55122
+2026-12-06 02:05:12,608 - INFO - Progress: 32000/55122
+2026-12-06 02:05:18,956 - INFO - Progress: 33000/55122
+2026-12-06 02:05:25,312 - INFO - Progress: 34000/55122
+2026-12-06 02:05:31,646 - INFO - Progress: 35000/55122
+2026-12-06 02:05:38,143 - INFO - Progress: 36000/55122
+2026-12-06 02:05:44,485 - INFO - Progress: 37000/55122
+2026-12-06 02:05:50,837 - INFO - Progress: 38000/55122
+2026-12-06 02:05:57,196 - INFO - Progress: 39000/55122
+2026-12-06 02:06:03,546 - INFO - Progress: 40000/55122
+2026-12-06 02:06:09,914 - INFO - Progress: 41000/55122
+2026-12-06 02:06:16,293 - INFO - Progress: 42000/55122
+2026-12-06 02:06:22,628 - INFO - Progress: 43000/55122
+2026-12-06 02:06:28,973 - INFO - Progress: 44000/55122
+2026-12-06 02:06:35,330 - INFO - Progress: 45000/55122
+2026-12-06 02:06:41,676 - INFO - Progress: 46000/55122
+2026-12-06 02:06:48,038 - INFO - Progress: 47000/55122
+2026-12-06 02:06:54,383 - INFO - Progress: 48000/55122
+2026-12-06 02:07:00,738 - INFO - Progress: 49000/55122
+2026-12-06 02:07:07,138 - INFO - Progress: 50000/55122
+2026-12-06 02:07:13,512 - INFO - Progress: 51000/55122
+2026-12-06 02:07:19,865 - INFO - Progress: 52000/55122
+2026-12-06 02:07:26,234 - INFO - Progress: 53000/55122
+2026-12-06 02:07:32,619 - INFO - Progress: 54000/55122
+2026-12-06 02:07:39,021 - INFO - Progress: 55000/55122
+2026-12-06 02:07:39,833 - INFO - Progress: 55122/55122
+2026-12-06 02:07:39,834 - INFO - 
 [3/3] GENERATING OPTIMIZED OUTPUT
-2026-12-05 17:48:07,211 - INFO - ------------------------------------------------------------
-2026-12-05 17:48:07,211 - INFO - Starting quality filtering on 55089 channels...
-2026-12-05 17:48:07,213 - INFO - Working channels: 4855/55089
-2026-12-05 17:48:07,214 - INFO - After quality filter (removed low-quality tags & blocked countries): 4855/4855
-2026-12-05 17:48:07,214 - INFO - Fast enough (ping <= 3400ms): 4855/4855
-2026-12-05 17:48:07,216 - INFO - After URL deduplication: 3756
-2026-12-05 17:48:07,220 - INFO - Final channels: 3711
-2026-12-05 17:48:07,220 - INFO -   └─ 4K/UHD: 7 | 1080p: 1678 | Unknown quality: 2026 | Enhanced: 0
-2026-12-05 17:48:07,221 - INFO - Ping breakdown - Excellent: 3083, Good: 491, Acceptable: 137
-2026-12-05 17:48:07,221 - INFO - Generating high-quality M3U playlist...
-2026-12-05 17:48:07,228 - INFO - Generated playlist with 3711 optimized channels
-2026-12-05 17:48:07,229 - INFO - 
+2026-12-06 02:07:39,834 - INFO - ------------------------------------------------------------
+2026-12-06 02:07:39,834 - INFO - Starting quality filtering on 55122 channels...
+2026-12-06 02:07:39,836 - INFO - Working channels: 5018/55122
+2026-12-06 02:07:39,836 - INFO - After quality filter (removed low-quality tags & blocked countries): 5018/5018
+2026-12-06 02:07:39,837 - INFO - Fast enough (ping <= 3400ms): 5018/5018
+2026-12-06 02:07:39,838 - INFO - After URL deduplication: 3885
+2026-12-06 02:07:39,843 - INFO - Final channels: 3829
+2026-12-06 02:07:39,843 - INFO -   └─ 4K/UHD: 8 | 1080p: 1689 | Unknown quality: 2132 | Enhanced: 0
+2026-12-06 02:07:39,844 - INFO - Ping breakdown - Excellent: 3441, Good: 320, Acceptable: 68
+2026-12-06 02:07:39,844 - INFO - Generating high-quality M3U playlist...
+2026-12-06 02:07:39,850 - INFO - Generated playlist with 3829 optimized channels
+2026-12-06 02:07:39,852 - INFO - 
 ============================================================
-2026-12-05 17:48:07,229 - INFO - ✓✓✓ SUCCESS! Generated 3711 OPTIMIZED channels
-2026-12-05 17:48:07,229 - INFO - Strategy: Prioritized 1080p+, removed low-quality, ping <=3400ms
-2026-12-05 17:48:07,229 - INFO - Execution time: 10m 28s
-2026-12-05 17:48:07,229 - INFO - Playlist saved to: playlist.m3u
-2026-12-05 17:48:07,229 - INFO - ============================================================
+2026-12-06 02:07:39,852 - INFO - ✓✓✓ SUCCESS! Generated 3829 OPTIMIZED channels
+2026-12-06 02:07:39,852 - INFO - Strategy: Prioritized 1080p+, removed low-quality, ping <=3400ms
+2026-12-06 02:07:39,852 - INFO - Execution time: 8m 47s
+2026-12-06 02:07:39,852 - INFO - Playlist saved to: playlist.m3u
+2026-12-06 02:07:39,852 - INFO - ============================================================
